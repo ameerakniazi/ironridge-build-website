@@ -34,7 +34,7 @@ A multi-page website for **Ironridge Build Co.**, a fictional general contractor
 ## Folder Structure
 
 ```
-ironridge-build/
+ironridge-build-website/
 ├── index.html
 ├── services.html
 ├── projects.html
@@ -44,18 +44,17 @@ ironridge-build/
 ├── careers.html
 ├── styles.css
 ├── README.md
-└── images/
-    ├── image-01.jpg
-    ├── image-02.jpg
-    ├── image-03.jpg
-    └── image-04.jpg
+├── image-01.jpg
+├── image-02.jpg
+├── image-03.jpg
+└── image-04.jpg
 ```
 
 ## How to Run
 
 No installation is needed.
 
-1. Keep all the files and the `images` folder together in one folder.
+1. Keep all the files, including the 4 photos, together in one folder.
 2. Double-click **`index.html`** to open it in any web browser (Chrome, Edge, Firefox).
 3. Use the menu at the top to move between pages.
 

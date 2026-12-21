@@ -112,4 +112,4 @@ footer a:hover { color: var(--orange); }
   .bg-band { background-attachment: scroll; padding: 80px 0; }
   .glass { padding: 24px; }
   .slider:before { background: rgba(28,31,36,0.7); }
-}
+}.brand { pointer-events: none; }
